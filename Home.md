@@ -76,3 +76,78 @@ Per dur a terme aquesta pràctica, necessitarem l'IDE `netbeans v11.0`, amb l'in
 
 ---
 
+***Segon exercici***
+
+---
+
+**Afegint atributs al diagrama**
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/Sin%20título.png)
+
+---
+
+**Diagrama de classes**
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/2.png)
+
+---
+
+**Generació de classes**
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/3.png)
+
+---
+
+**Classes generades**
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/4.png)
+
+---
+
+**Classe **
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
+
+---
+
+**Classe **
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
+
+---
+
+**Classe **
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
+
+---
+
+**Classe **
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
+
+---
+
+**Classe **
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
+
+---
+
+**Classe **
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
+
+---
+
+**Classe **
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
+
+---
+
+**Classe **
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
+
+---
