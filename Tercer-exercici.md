@@ -20,43 +20,43 @@
 
 ---
 
-**Classes generades**
+**Classe Diagnostics**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/ef5ab5a0d61ebba0c0050cffe9946f787f41232f/4.png)
 
 ---
 
-**Classe Aficionats**
+**Classe Llit**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/ef5ab5a0d61ebba0c0050cffe9946f787f41232f/5.png)
 
 ---
 
-**Classe Aficionats**
+**Classe Metges**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/ef5ab5a0d61ebba0c0050cffe9946f787f41232f/6.png)
 
 ---
 
-**Classe Aficionats**
+**Classe Pacient**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/ef5ab5a0d61ebba0c0050cffe9946f787f41232f/7.png)
 
 ---
 
-**Classe Aficionats**
+**Classe Planta**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/ef5ab5a0d61ebba0c0050cffe9946f787f41232f/8.png)
 
 ---
 
-**Classe Aficionats**
+**Classe Targetes**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/ef5ab5a0d61ebba0c0050cffe9946f787f41232f/9.png)
 
 ---
 
-**Classe Aficionats**
+**Classe Visita**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/ef5ab5a0d61ebba0c0050cffe9946f787f41232f/10.png)
 
