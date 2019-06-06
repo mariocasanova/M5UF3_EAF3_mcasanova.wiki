@@ -1,5 +1,7 @@
 Welcome to the M5UF3_EAF3_mcasanova wiki!
 
+Per dur a terme aquesta pràctica, necessitarem l'IDE `netbeans v11.0`, amb l'integració de `Visual Paradigm`
+
 ***Primer exercici***
 
 ---
