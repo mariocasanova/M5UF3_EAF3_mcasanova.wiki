@@ -26,39 +26,51 @@ Welcome to the M5UF3_EAF3_mcasanova wiki!
 
 ---
 
-**Classe **
+**Classe Agents**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/0159b825b9e78858e6a579060758e24438f33729/5.png)
 
 ---
 
-**Classe **
+**Classe Assegurances**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/0159b825b9e78858e6a579060758e24438f33729/6.png)
 
 ---
 
-**Classe **
+**Classe Automovil**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/0159b825b9e78858e6a579060758e24438f33729/7.png)
 
 ---
 
-**Classe **
+**Classe Beneficiari**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/0159b825b9e78858e6a579060758e24438f33729/8.png)
 
 ---
 
-**Classe **
+**Classe Client**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/0159b825b9e78858e6a579060758e24438f33729/9.png)
 
 ---
 
-**Classe **
+**Classe Contracte**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/0159b825b9e78858e6a579060758e24438f33729/10.png)
+
+---
+
+**Classe Llar**
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/0159b825b9e78858e6a579060758e24438f33729/11.png)
+
+---
+
+**Classe Vida**
+
+![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/0159b825b9e78858e6a579060758e24438f33729/12.png)
 
 ---
 
