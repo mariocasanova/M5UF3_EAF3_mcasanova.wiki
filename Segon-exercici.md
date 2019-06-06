@@ -26,55 +26,55 @@
 
 ---
 
-**Classe **
+**Classe Aficionats**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/5.png)
 
 ---
 
-**Classe **
+**Classe Canço**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/6.png)
 
 ---
 
-**Classe **
+**Classe Companyia**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/7.png)
 
 ---
 
-**Classe **
+**Classe Disc**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/8.png)
 
 ---
 
-**Classe **
+**Classe Format**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/9.png)
 
 ---
 
-**Classe **
+**Classe Grup**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/10.png)
 
 ---
 
-**Classe **
+**Classe Historic**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/11.png)
 
 ---
 
-**Classe **
+**Classe Music**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/12.png)
 
 ---
 
-**Classe **
+**Classe Professionals**
 
 ![](https://github.com/mariocasanova/M5UF3_EAF3_mcasanova/blob/670629ca91b229c53cabee0d00fe47ba1d580fa8/13.png)
 
